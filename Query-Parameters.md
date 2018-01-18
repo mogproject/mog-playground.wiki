@@ -24,6 +24,6 @@ Shogi Playground accepts the following query parameters.
 |`action`|`image` or `notes`|Special action.<br/><br/>`image`: Create image<br/>`notes`: Notes View Mode<br/><br/>Default: None|`action=image`|
 |`free`|`true` or `false`|Free Mode. The turn-to-move never changes in the game play.<br/><br/>`true`: Enabled<br/>`false`: Disabled<br/><br/>Default: `false`|`free=true`|
 |`embed`|`true` or `false`|Embedded Mode. The sidebars, menu, and Edit and Resign buttons are not shown.<br/><br/>`true`: Enabled<br/>`false`: Disabled<br/><br/>Default: `false`|`embed=true`|
-|`device`|`1` or `2`|**\<For Developers\>**<br/><br/>Specify the device type.<br/><br/>`1`: Mobile Portrait<br/>`2`: Mobile Landscape<br/><br/>Default: Auto Detect|`device=1`|
+|`device`|`1` or `2`|**\<For Developers\>**<br/><br/>Specifies the device type.<br/><br/>`1`: Mobile Portrait<br/>`2`: Mobile Landscape<br/><br/>Default: Auto Detect|`device=1`|
 |`dev`|`true` or `false`|**\<For Developers\>**<br/><br/>Dev Mode.<br/><br/>`true`: Use settings for the Dev environment<br/>`false`: Use settings for the production environment<br/><br/>Default: `false`|`dev=true`|
 |`debug`|`true` or `false`|**\<For Developers\>**<br/><br/>Debug Mode.<br/><br/>`true`: Output verbose messages<br/>`false`: Not output debug messages<br/><br/>Default: `false`|`debug=true`|
