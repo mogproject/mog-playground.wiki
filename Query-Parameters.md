@@ -13,7 +13,7 @@ Shogi Playground accepts the following query parameters.
 |`c`*x* or `c`*y*`.`*x*|String|Game comments.<br/><br/>*x*: Position Number<br/>*y*: Branch Number (Trunk=0)<br/><br/>Default: None|`c0=Comment%201`<br/>`c1.23=Comment%202`|
 |`mlang`|`en` or `ja`|Message language.<br/><br/>`en`: English<br/>`ja`: Japanese<br/><br/>Default: Saved settings (if available) or the browser's default language|`mlang=en`|
 |`rlang`|`en` or `ja`|Record language.<br/><br/>`en`: Western Notation<br/>`ja`: Japanese Notation<br/><br/>Default: Saved settings (if available) or the browser's default language|`rlang=ja`|
-|`p`|`ja1`, `ja2`, `ja3` or `en1`|Piece graphic.<br/><br/>`ja1`: Japanese One Character<br/>`ja2`: Japanese One Character Graphical<br/>`ja3`: Japanese Two Characters Graphical<br/>`en1`: Western One Character<br/><br/>Default: Saved settings (if available) or `ja1`|`p=en1`|
+|`p`|`ja1`, `ja2`, `ja3`, `en1` or `hd1`|Piece graphic.<br/><br/>`ja1`: Japanese One Character<br/>`ja2`: Japanese One Character Graphical<br/>`ja3`: Japanese Two Characters Graphical<br/>`en1`: Western One Character<br/>`hd1`: Hidetchi's International Design<br/><br/>Default: Saved settings (if available) or `ja1`|`p=en1`|
 |`flip`|`true`, `false`, or `double`|Board flip.<br/><br/>`true`: Flipped<br/>`false`: Not Flipped<br/>`double`: Double Board Mode<br/><br/>Default: `false`|`flip=true`|
 |`sz`|Positive Integer|Piece size. The width of a piece on board in pixels. This determines the board size.<br/><br/>Default: Saved settings (if available) or Automatic|`sz=30`|
 |`layout`|`s`, `c`, or `w`|Board layout.<br/><br/>`s`: Standard<br/>`c`: Compact<br/>`w`: Wide<br/><br/>Default: Saved settings (if available) or Standard|`layout=w`|
