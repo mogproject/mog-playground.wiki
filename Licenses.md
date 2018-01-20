@@ -12,5 +12,5 @@
 |ja4|ichiji|Hidetchi|Approved by Hidetchi on 1/19/2018|
 |ja5|ichiji_ryoko|Hidetchi|Approved by Hidetchi on 1/19/2018|
 |en1||Lora Fonts|[SIL Open Font License, Version 1.1](http://scripts.sil.org/OFL)|
-|hd1||Hidetchi|Approved by Hidetchi on 1/19/2018|
+|hd1|hidetchi|Hidetchi|Approved by Hidetchi on 1/19/2018|
 |cz1||Shogi.cz||
