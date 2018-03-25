@@ -17,6 +17,7 @@ Shogi Playground accepts the following query parameters.
 |`flip`|`true`, `false`, or `double`|Board flip.<br/><br/>`true`: Flipped<br/>`false`: Not Flipped<br/>`double`: Double Board Mode<br/><br/>Default: `false`|`flip=true`|
 |`sz`|Positive Integer|Piece size. The width of a piece on board in pixels. This determines the board size.<br/><br/>Default: Saved settings (if available) or Automatic|`sz=30`|
 |`layout`|`s`, `c`, or `w`|Board layout.<br/><br/>`s`: Standard<br/>`c`: Compact<br/>`w`: Wide<br/><br/>Default: Saved settings (if available) or Standard|`layout=w`|
+|`bi`|`en`, `ja`, or `n`|Coordinates on the board.<br/><br/>`en`: English<br/>`ja`: Japanese<br/>`n`: Numbers only<br/><br/>Default: Saved settings (if available) or the browser's default language|`bi=n`|
 |`bn`|String|Black player's name.<br/><br/>Default: `Black` (depending on the message language)|`bn=Alice`|
 |`wn`|String|White player's name.<br/><br/>Default: `White` (depending on the message language)|`wn=Bob`|
 |`ve`|`true` or `false`|Visual effect.<br/><br/>`true`: Enabled<br/>`false`: Disabled<br/><br/>Default: Saved settings (if available) or `true`|`ve=false`|
