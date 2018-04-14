@@ -9,6 +9,7 @@ Shogi Playground accepts the following query parameters.
 |:--|:--|:--|:--|
 |`u`|*USEN Formatted String*|Game record (including branches) representation in the USEN (Url Safe sfen-Extended Notation) format.<br/><br/>Default: Hirate + No moves|`u=~0.7ku36e8uc.`|
 |`sfen`|*SFEN Formatted String*|**\<DEPRECATED\>**<br/><br/>Game record representation (trunk only) in the SFEN (Shogi Forsyth-Edwards Notation) format.<br/><br/>Default: Hirate + No moves|`sfen=lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b - 0 7g7f 3c3d 2g2f`|
+|`r`|*Encoded URL String*|URL to an external record file. The value must be encoded properly.|`r=https%3A%2F%2Fmogproject.com%2Fpath_to_the%2Fawesome.kif`|
 |`move`|*x* or *y*`.`*x*|Display position.<br/><br/>*x*: Position Number<br/>*y*: Branch Number (Trunk=0)<br/><br/>Default: `0.0`|`move=5`<br/>`move=1.23`|
 |`c`*x* or `c`*y*`.`*x*|String|Game comments.<br/><br/>*x*: Position Number<br/>*y*: Branch Number (Trunk=0)<br/><br/>Default: None|`c0=Comment%201`<br/>`c1.23=Comment%202`|
 |`mlang`|`en` or `ja`|Message language.<br/><br/>`en`: English<br/>`ja`: Japanese<br/><br/>Default: Saved settings (if available) or the browser's default language|`mlang=en`|
