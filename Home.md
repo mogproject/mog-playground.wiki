@@ -1,7 +1,7 @@
 ### Specification
 
 - [Query Parameters](Query-Parameters)
-- [USEN Format](USEN_Format)
+- [USEN Format](USEN-Format)
 
 ### Licenses
 
