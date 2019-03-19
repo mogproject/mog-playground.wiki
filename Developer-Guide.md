@@ -58,13 +58,30 @@ $ python3 --version
 Python 3.7.2
 ```
 
+### 2. Clone Repositories
 
-### Repository Dependencies
+Shogi Playground depends on the follwoing repositories.
 
-`mog-playground` depends on 2 other repositories.
+- [mog-core-scala](https://github.com/mogproject/mog-core-scala)
 
-- mog-core-scala
-- mog-frontend
+`mog-core-scala` is a library for core shogi functionalities and input / output definitions. The mate solver is included in this library. The library should work with both Scala and Scala.js.
+
+Used for: Shogi Playground, Shogi Playground Live!, Shogi Bot, Shogi Playground APIs, [mog-image](https://github.com/mogproject/mog-image)
+
+- [mog-frontend](https://github.com/mogproject/mog-frontend)
+
+`mog-frontend` is a front-end library for Shogi Playground and Shogi Playground Live! Using the `git` command, please clone this repository.
+
+Used for: Shogi Playground, Shogi Playground Live!
+
+- mog-playground (this repository)
+
+In most cases, you will not need to update the code in `mog-playground`.
+
+
+### 3. Build mog-frontend
+
+
 
 ### Dependencies
 
