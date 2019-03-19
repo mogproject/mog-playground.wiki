@@ -164,8 +164,8 @@ Please create a pull request in the repository where the code exists.
 
 Code review will be done by Admin.
 
-### 2.5 Publication
+### 2.5 Deployment
 
-Publication will be done by Admin.
+Deployment will be done by Admin.
 
 In the `mog-playground` repository, run `sbt publish`.
