@@ -6,6 +6,10 @@ Here we introduce how to set up your local environment.
 
 ### 1. Install Prerequisites
 
+- (Optional) [GNU Make](https://www.gnu.org/software/make/)
+
+Some build commands are written in `Makefile`. You will need the `make` command to help automate the development process.
+
 - [Java SE Development Kit 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 The following development tools require Java 8 or later. From Oracle's website, install the latest version of Java Development Kit (JDK) on your platform.
