@@ -1,10 +1,10 @@
 This document is for all developers / contributors of Shogi Playground.
 
-## Getting Started
+## 1. Getting Started
 
 Here we introduce how to set up your local environment.
 
-### 1. Install Prerequisites
+### 1.1 Install Prerequisites
 
 - (Optional) [GNU Make](https://www.gnu.org/software/make/)
 
@@ -58,7 +58,7 @@ $ python3 --version
 Python 3.7.2
 ```
 
-### 2. Clone Repositories
+### 1.2 Clone Repositories
 
 Shogi Playground depends on the follwoing repositories.
 
@@ -81,7 +81,7 @@ Used for: Shogi Playground, Shogi Playground Live!
 In most cases, you will not need to update the code in `mog-playground`.
 
 
-### 3. Build mog-frontend
+### 1.3 Build mog-frontend
 
 Once you have cloned the `mog-frontend` library, you can build source code locally. The following commands should be run on your `mog-frontend` root directory.
 
@@ -106,7 +106,7 @@ make
 Note: You will see this warning, but it is expected: `[warn] Multiple main classes detected.`
 
 
-### 4. Run mog-frontend
+### 1.4 Run mog-frontend
 
 To run the testing site of `mog-frontend` (almost identical to Shogi Playground), you will need two command-line terminals.
 
@@ -132,7 +132,7 @@ Note: Some features of Shogi Playground may access external servers such as Shog
 
 Note: If you update `mog-core-scala` code, you will have to modify `build.sbt` in the `mog-frontend` repository. Otherwise, `sbt` will download the latest source code from GitHub.
 
-### 5. Tips
+### 1.5 Tips
 
 - You may perform continuous building by the following command (`sbt` will watch source files and build automatically).
 
@@ -142,3 +142,30 @@ $ sbt
 ```
 
 - In tmux, `./scripts/tmux_start.sh` will help automate your tasks.
+
+
+## 2. Development Cycle
+
+### 2.1 Update Code Locally
+
+Create a new branch in your develop environment.
+
+The repository will be usually `mog-frontend`, sometimes `mog-core-scala`, and rarely `mog-playground`.
+
+### 2.2 Test Your Code Locally
+
+In addition to manual testing, make sure to pass all unit tests (run `make test`) before creating a pull request.
+
+### 2.3 Create Pull Request
+
+Please create a pull request in the repository where the code exists.
+
+### 2.4 Code Review
+
+Code review will be done by Admin.
+
+### 2.5 Publication
+
+Publication will be done by Admin.
+
+In the `mog-playground` repository, run `sbt publish`.
