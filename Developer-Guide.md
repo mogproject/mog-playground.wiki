@@ -32,8 +32,6 @@ $ sbt sbtVersion
 [info] 1.2.8
 ```
 
-
-
 ### Repository Dependencies
 
 `mog-playground` depends on 2 other repositories.
