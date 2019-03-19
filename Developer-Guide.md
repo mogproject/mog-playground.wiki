@@ -29,7 +29,7 @@ Note: Please avoid using older versions than Java 8 u101. They will cause https 
 
 Shogi Playground is developed with Scala and the build tool `sbt`. Install the latest version of `sbt` from the link above.
 
-Make sure to have `sbt` installed (output may vary).
+Make sure to have `sbt` installed (output may vary). The version must be 1.0.0 or later.
 
 ```
 $ sbt sbtVersion
