@@ -1,3 +1,10 @@
+### Repository Dependencies
+
+`mog-playground` depends on 2 other repositories.
+
+- mog-core-scala
+- mog-frontend
+
 ### Dependencies
 
 | Library       | Purpose      | URL  |
