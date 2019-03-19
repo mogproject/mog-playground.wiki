@@ -19,6 +19,8 @@ Java(TM) SE Runtime Environment (build 1.8.0_201-b09)
 Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
 ```
 
+Note: Please avoid using older versions than Java 8 u101. They will cause https certificate issues when `sbt` attempts to download dependencies.
+
 - [sbt](https://www.scala-sbt.org/)
 
 Shogi Playground is developed with Scala and the build tool `sbt`. Install the latest version of `sbt` from the link above.
