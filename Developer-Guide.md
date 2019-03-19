@@ -1,3 +1,39 @@
+This document is for all developers / contributors of Shogi Playground.
+
+## Getting Started
+
+Here we introduce how to set up your local environment.
+
+### 1. Install Prerequisites
+
+- [Java SE Development Kit 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+The following development tools require Java 8 or later. From Oracle's website, install the latest version of Java Development Kit (JDK) on your platform.
+
+Make sure to have JDK 8+ installed (output may vary).
+
+```
+$ java -version
+java version "1.8.0_201"
+Java(TM) SE Runtime Environment (build 1.8.0_201-b09)
+Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
+```
+
+- [sbt](https://www.scala-sbt.org/)
+
+Shogi Playground is developed with Scala and the build tool `sbt`. Install the latest version of `sbt` from the link above.
+
+Make sure to have `sbt` installed (output may vary).
+
+```
+$ sbt sbtVersion
+[warn] No sbt.version set in project/build.properties, base directory: /proj/mogproject
+[info] Set current project to mogproject (in build file:/proj/mogproject/)
+[info] 1.2.8
+```
+
+
+
 ### Repository Dependencies
 
 `mog-playground` depends on 2 other repositories.
