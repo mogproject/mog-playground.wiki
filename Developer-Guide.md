@@ -49,6 +49,15 @@ $ npm -v
 6.4.1
 ```
 
+- [Python 3](https://www.python.org/downloads/)
+
+We use Python 3 to launch a local web server for testing. Make sure that `python3` command is available on your platform.
+
+```
+$ python3 --version
+Python 3.7.2
+```
+
 
 ### Repository Dependencies
 
