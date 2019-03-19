@@ -72,6 +72,8 @@ Used for: Shogi Playground, Shogi Playground Live!, Shogi Bot, Shogi Playground 
 
 `mog-frontend` is a front-end library for Shogi Playground and Shogi Playground Live! Using the `git` command, please clone this repository.
 
+Example: `git clone git@github.com:mogproject/mog-frontend.git`
+
 Used for: Shogi Playground, Shogi Playground Live!
 
 - mog-playground (this repository)
