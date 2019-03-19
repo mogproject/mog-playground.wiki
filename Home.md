@@ -1,6 +1,7 @@
 ### Developer Guide
 
 - [Developer Guide](Developer-Guide)
+- [FAQ](FAQ)
 
 ### Specification
 
