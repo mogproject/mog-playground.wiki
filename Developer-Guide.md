@@ -34,6 +34,18 @@ $ sbt sbtVersion
 [info] 1.2.8
 ```
 
+- [Node.js](https://nodejs.org/en/download/)
+
+Node.js and `npm` are required for unit-testing. Install the latest version of Node.js from the official website.
+
+Make sure to have `npm` installed (output may vary).
+
+```
+$ npm -v
+6.4.1
+```
+
+
 ### Repository Dependencies
 
 `mog-playground` depends on 2 other repositories.
