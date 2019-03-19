@@ -2,7 +2,11 @@
 
 ## 1. How to add a piece graphic?
 
-### Update Code In `mog-frontend`:
+### Add SVG files in `mog-frontend`
+
+Put files in `assets/img/p/***`
+
+### Update Code in `mog-frontend`
 
 - `src/main/scala/com/mogproject/mogami/frontend/model/PieceFace.scala`
 
