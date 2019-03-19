@@ -8,7 +8,7 @@ Here we introduce how to set up your local environment.
 
 - (Optional) [GNU Make](https://www.gnu.org/software/make/)
 
-Some build commands are written in `Makefile`. You will need the `make` command to help automate the development process.
+Some build commands are written in `Makefile`. You will need the `make` command to help automate the development process. Development commands are designed to be run on Mac OS.
 
 - [Java SE Development Kit 8](https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
