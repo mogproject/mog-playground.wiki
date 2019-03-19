@@ -64,7 +64,7 @@ Shogi Playground depends on the follwoing repositories.
 
 - [mog-core-scala](https://github.com/mogproject/mog-core-scala)
 
-`mog-core-scala` is a library for core shogi functionalities and input / output definitions. The mate solver is included in this library. The library should work with both Scala and Scala.js.
+`mog-core-scala` is a library for core shogi rules as well as input / output definitions. The mate solver is also included in this library. The library should work with both Scala and Scala.js.
 
 Used for: Shogi Playground, Shogi Playground Live!, Shogi Bot, Shogi Playground APIs, [mog-image](https://github.com/mogproject/mog-image)
 
@@ -83,43 +83,62 @@ In most cases, you will not need to update the code in `mog-playground`.
 
 ### 3. Build mog-frontend
 
+Once you have cloned the `mog-frontend` library, you can build source code locally. The following commands should be run on your `mog-frontend` root directory.
 
+- Install Node.js libraries
 
-### Dependencies
-
-| Library       | Purpose      | URL  |
-|:--------------|:-------------|:-----|
-|ecl_new.js     |Japanese character set decoder|http://www.drk7.jp/MT/archives/001324.html |
-
-### For developers
-
-##### Development
+If you do not have the following libraries, install them using the `npm` command.
 
 ```
 npm install jsdom
-sbt gen-idea  # workaround
+npm install uglify-js
+npm install uglifycss
 ```
 
-##### Testing
+- Build Scala source
+
+Run the following command.
 
 ```
-sbt
+make
 ```
 
-- In the `sbt` console
+Note: You will see this warning, but it is expected: `[warn] Multiple main classes detected.`
+
+
+### 4. Run mog-frontend
+
+To run the testing site of `mog-frontend` (almost identical to Shogi Playground), you will need two command-line terminals.
+
+- Terminal 1
+
+Run the following command to launch a local HTTP server.
 
 ```
-> ~fastOptJS
+make server
 ```
 
-- In another terminal
+- Terminal 2
+
+Run the following command to open the testing URL on your default browser.
 
 ```
 make local
 ```
 
-##### Publishing
+Congratulations! Now you can play around Shogi Playground locally.
+
+Note: Some features of Shogi Playground may access external servers such as Shogi Playground APIs (https://kifu.co). Please test considerably or isolate your environment from the Internet.
+
+Note: If you update `mog-core-scala` code, you will have to modify `build.sbt` in the `mog-frontend` repository. Otherwise, `sbt` will download the latest source code from GitHub.
+
+### 5. Tips
+
+- You may perform continuous building by the following command (`sbt` will watch source files and build automatically).
 
 ```
-make publish
+$ sbt
+> ~test:fastOptJS
 ```
+
+- In tmux, `./scripts/tmux_start.sh` will help automate your tasks.
