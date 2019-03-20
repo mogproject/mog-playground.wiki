@@ -83,7 +83,7 @@ In most cases, you will not need to update the code in `mog-playground`.
 
 ### 1.3 Build mog-frontend
 
-Once you have cloned the `mog-frontend` library, you can build source code locally. The following commands should be run on your `mog-frontend` root directory.
+Once you have cloned the `mog-frontend` library, you can build source code locally. The following commands should be run in your `mog-frontend` root directory.
 
 - Install Node.js libraries
 
