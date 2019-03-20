@@ -103,7 +103,7 @@ Run the following command.
 make
 ```
 
-Note: You will see this warning, but it is expected: `[warn] Multiple main classes detected.`
+Note: Some warnings are safe to ignore, like this: `[warn] Multiple main classes detected.`
 
 
 ### 1.4 Run mog-frontend
