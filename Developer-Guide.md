@@ -87,7 +87,7 @@ Once you have cloned the `mog-frontend` library, you can build source code local
 
 - Install Node.js libraries
 
-If you do not have the following libraries, install them using the `npm` command.
+If you do not have the following libraries globally, install them using the `npm` command.
 
 ```
 npm install jsdom
