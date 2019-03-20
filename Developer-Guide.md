@@ -156,6 +156,8 @@ The repository will be usually `mog-frontend`, sometimes `mog-core-scala`, and r
 
 In addition to manual testing, make sure to pass all unit tests (run `make test`) before creating a pull request.
 
+There is no unit test in `mog-playground`.
+
 ### 2.3 Create Pull Request
 
 Please create a pull request in the repository where the code exists.
