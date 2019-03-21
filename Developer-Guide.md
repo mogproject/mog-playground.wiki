@@ -146,27 +146,32 @@ $ sbt
 
 ## 2. Development Cycle
 
-### 2.1 Update Code Locally
+### 2.1 Fork the Repository
 
-Create a new branch in your develop environment.
+Fork appropriate repository (usually `mog-frontend`, sometimes `mog-core-scala`) to your GitHub account.
 
-The repository will be usually `mog-frontend`, sometimes `mog-core-scala`, and rarely `mog-playground`.
+### 2.2 Update Code Locally
 
-### 2.2 Test Your Code Locally
+Create a feature branch in your develop environment.
+
+### 2.3 Test Your Code Locally
 
 In addition to manual testing, make sure to pass all unit tests (run `make test`) before creating a pull request.
 
 There is no unit test in `mog-playground`.
 
-### 2.3 Create Pull Request
+### 2.4 Create Pull Request
 
 Please create a pull request in the repository where the code exists.
 
-### 2.4 Code Review
+See: Creating a pull request from a fork
+https://help.github.com/en/articles/creating-a-pull-request-from-a-fork
+
+### 2.5 Code Review
 
 Code review will be done by Admin.
 
-### 2.5 Deployment
+### 2.6 Deployment
 
 Deployment will be done by Admin.
 
