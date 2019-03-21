@@ -90,9 +90,9 @@ Once you have cloned the `mog-frontend` library, you can build source code local
 If you do not have the following libraries globally, install them using the `npm` command.
 
 ```
-npm install jsdom
-npm install uglify-js
-npm install uglifycss
+npm install jsdom -g
+npm install uglify-js -g
+npm install uglifycss -g
 ```
 
 - Build Scala source
