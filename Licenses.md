@@ -14,3 +14,6 @@
 |en1||Lora Fonts|[SIL Open Font License, Version 1.1](http://scripts.sil.org/OFL)|
 |hd1|hidetchi|Hidetchi|Approved by Hidetchi on 1/19/2018|
 |cz1||Shogi.cz||
+|cz2|Shogi.cz Black & White|Shogi.cz||
+|in1|InternationalizedPieces:Shogi:Plastic|CouchTomato87|CC-BY-4.0|
+|in2|InternationalizedPieces:Shogi:Wood|CouchTomato87|CC-BY-4.0|
