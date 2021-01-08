@@ -25,6 +25,8 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.201-b09, mixed mode)
 
 Note: Please avoid using older versions than Java 8 u101. They will cause https certificate issues when `sbt` attempts to download dependencies.
 
+*Important*: Avoid JDK 13 and later as noted on [sbt's website](https://www.scala-sbt.org/download.html). A workaround should be to install [jenv](https://www.jenv.be/) and configure JDK 8 in your system.
+
 - [sbt](https://www.scala-sbt.org/)
 
 Shogi Playground is developed with Scala and the build tool `sbt`. Install the latest version of `sbt` from the link above.
